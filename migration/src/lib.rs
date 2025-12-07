@@ -8,6 +8,7 @@ mod m20241207_000003_storage_locations;
 mod m20241207_000004_items;
 mod m20241207_000005_item_sub_tags;
 
+mod m20251207_181026_passkeys;
 pub struct Migrator;
 
 #[async_trait::async_trait]
@@ -20,6 +21,7 @@ impl MigratorTrait for Migrator {
             Box::new(m20241207_000003_storage_locations::Migration),
             Box::new(m20241207_000004_items::Migration),
             Box::new(m20241207_000005_item_sub_tags::Migration),
+            Box::new(m20251207_181026_passkeys::Migration),
             // inject-above (do not remove this comment)
         ]
     }

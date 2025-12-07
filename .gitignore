@@ -18,3 +18,7 @@ target/
 
 *.sqlite
 *.sqlite-*
+
+utakata_*.db
+utakata_*.db-shm
+utakata_*.db-wal
